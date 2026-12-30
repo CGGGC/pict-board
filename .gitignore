@@ -1,0 +1,37 @@
+# IDE settings, database connections, and generated files
+.idea/
+*.iml
+.vscode/
+.gradle/
+build/
+out/
+*.log
+
+# Local configuration, credentials, and database exports
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+application-local.yaml
+application-secrets.*
+gradle.properties
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.dump
+*.sql.gz
+/backups/
+/dumps/
+
+# Keep the development guide and study record in the repository
+/docs/*
+!/docs/agents.md
+!/docs/코드 구조 정리.md
+
+# Keep the local tests out of the published source tree
+/src/test/
+/board/board/src/test/
