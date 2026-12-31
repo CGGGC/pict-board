@@ -27,10 +27,8 @@ gradle.properties
 /backups/
 /dumps/
 
-# Keep the development guide and study record in the repository
-/docs/*
-!/docs/agents.md
-!/docs/코드 구조 정리.md
+# Keep study notes local
+/learning-notes/
 
 # Keep the local tests out of the published source tree
 /src/test/
